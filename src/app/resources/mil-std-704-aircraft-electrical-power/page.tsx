@@ -20,6 +20,7 @@ export default function MilStd704AircraftElectricalPowerPage() {
   return (
     <ResourceArticle
       route="/resources/mil-std-704-aircraft-electrical-power"
+      articleType="TechArticle"
       breadcrumb={{
         links: [
           { href: "/", label: "Home" },

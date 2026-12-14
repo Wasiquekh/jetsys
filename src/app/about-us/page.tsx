@@ -8,6 +8,7 @@ import Image from "next/image";
 import AboutLineAnimation from "../components/AboutLineAnimation";
 import ScrollUpText from "../components/ScrollUpText";
 import TeamSlider from "../components/TeamSlider";
+import Link from "next/link";
 
 import "swiper/css";
 
@@ -134,6 +135,40 @@ const Page = () => {
             </div>
           </div>
         </section>
+        <section>
+          <div className="container">
+            <h2 className="text-primary text-[22px] md:text-[32px] font-extrabold uppercase mb-6 horizon">
+              Inside Jetsys Defence
+            </h2>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <Link
+                href="/about-us/leadership"
+                className="group bg-[#EDEBD2] border border-primary rounded-2xl p-7 transition hover:shadow-md"
+              >
+                <h3 className="font-bold text-xl text-[#5C5649] mb-2 group-hover:text-primary">
+                  Leadership &amp; Engineering Team
+                </h3>
+                <p className="font-medium text-base">
+                  The directors, the four design disciplines behind our equipment, and how a
+                  job moves from drawing to dispatch.
+                </p>
+              </Link>
+              <Link
+                href="/about-us/manufacturing-facility#facility"
+                className="group bg-[#EDEBD2] border border-primary rounded-2xl p-7 transition hover:shadow-md"
+              >
+                <h3 className="font-bold text-xl text-[#5C5649] mb-2 group-hover:text-primary">
+                  Manufacturing Facility
+                </h3>
+                <p className="font-medium text-base">
+                  The Taloja unit: which processes run in house, what is sourced, and what
+                  inspection a unit passes before it leaves.
+                </p>
+              </Link>
+            </div>
+          </div>
+        </section>
+
         {/* OUR TEAM SECTION */}
 
         {/* ✅ Add slider exactly here */}

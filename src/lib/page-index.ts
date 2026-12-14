@@ -38,6 +38,20 @@ export const PAGE_INDEX: Record<string, PageRecord> = {
     published: "2025-10-20T11:36:04-04:00",
     modified: "2026-10-02T19:46:08+05:30",
   },
+  "/about-us/leadership": {
+    label: "Leadership & Engineering Team",
+    title: "Jetsys Defence Leadership & Engineering Team | Aerospace & Defence",
+    description: "The leadership & engineering team at Jetsys Defence \u2014 our directors, the disciplines behind our ground support equipment and runway spares, and how the team is organised.",
+    published: "2026-12-14",
+    modified: "2026-12-14",
+  },
+  "/about-us/manufacturing-facility": {
+    label: "Manufacturing Facility",
+    title: "Defence Manufacturing Facility at Taloja, Maharashtra | Jetsys Defence",
+    description: "The Jetsys Defence manufacturing facility at Taloja, Maharashtra \u2014 what the unit builds, which processes run in house, what is sourced, and how inspection works before dispatch.",
+    published: "2026-12-14",
+    modified: "2026-12-14",
+  },
   "/contact-us": {
     label: "Contact Jetsys Defence",
     title: "Contact Jetsys Defence | Enquiries & Quotes",
@@ -313,8 +327,8 @@ export const PAGE_INDEX: Record<string, PageRecord> = {
   },
   "/products/aviation-equipment/ground-supply-equipment/ground-power-unit": {
     label: "Ground Power Unit",
-    title: "Ground Power Unit – Aircraft GPU Systems & Manufacturers | Jetsys Defence",
-    description: "Discover advanced Ground Power Unit solutions by Jetsys Defence. Our aircraft Ground Power Unit ensures reliable performance, efficiency, and durability—trusted by leading GPU manufacturers.",
+    title: "Ground Power Unit (GPU) for Aircraft | 400 Hz & 28.5 V DC | Jetsys Defence",
+    description: "Ground power units supplying 400 Hz 115/200 V AC and 28.5 V DC to parked aircraft. Output types, ratings, connectors, standards and how to size a GPU for your fleet.",
     published: "2025-10-28T15:19:02+05:30",
     modified: "2026-10-02T19:32:13+05:30",
   },
@@ -1200,6 +1214,13 @@ export const PAGE_INDEX: Record<string, PageRecord> = {
     published: "2026-11-16T18:34:27+05:30",
     modified: "2026-11-16T18:34:27+05:30",
   },
+  "/resources/as50881-aerospace-wiring": {
+    label: "AS50881",
+    title: "AS50881 Aerospace Wiring Requirements Explained | Jetsys Defence",
+    description: "What SAE AS50881 requires of aerospace wiring: wire selection and derating, routing and separation, shielding, terminations, protection, inspection and the current revision.",
+    published: "2026-12-14",
+    modified: "2026-12-14",
+  },
   "/resources/aviation-fuel-testing-equipment": {
     label: "Aviation Fuel Testing Equipment & Fuel Trolleys",
     title: "Aviation Fuel Testing Equipment & Fuel Trolleys | Jetsys Defence",
@@ -1248,6 +1269,13 @@ export const PAGE_INDEX: Record<string, PageRecord> = {
     description: "Learn how to choose an aircraft tow bar for your fleet. Compare tow head fit, tug compatibility and towing limits, then request a configuration quote from Jetsys Defence.",
     published: "2026-11-18T12:36:53+05:30",
     modified: "2026-11-18T12:36:53+05:30",
+  },
+  "/resources/icao-annex-14-aerodrome-lighting": {
+    label: "ICAO Annex 14",
+    title: "ICAO Annex 14 Aerodrome Lighting Requirements Explained | Jetsys Defence",
+    description: "What ICAO Annex 14 requires for aerodrome lighting: approach, runway and taxiway systems, light characteristics, electrical supply, serviceability, and how it applies in India.",
+    published: "2026-12-14",
+    modified: "2026-12-14",
   },
   "/resources/inset-vs-elevated-airfield-lights": {
     label: "Inset vs Elevated Airfield Lights: The Difference",

@@ -49,6 +49,11 @@ const LABEL_OVERRIDES = {
   // Every /resources guide renders "Resources" in its breadcrumb; the hub's
   // meta title shortens to "Aviation & Aerospace Resources".
   "/resources": "Resources",
+  // Two About Us pages whose meta titles do not shorten to the crumb the site
+  // shows. Neither has a content file beside it to declare breadcrumbLabel in,
+  // and a Next.js page.tsx cannot carry the export, so they are listed here.
+  "/about-us/leadership": "Leadership & Engineering Team",
+  "/about-us/manufacturing-facility": "Manufacturing Facility",
 };
 
 function pageFiles(dir, out = []) {

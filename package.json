@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/check-no-stale-sitemaps.mjs",
+    "prebuild": "node scripts/check-no-stale-sitemaps.mjs && node scripts/check-no-placeholders.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"

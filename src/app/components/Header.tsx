@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { RxHamburgerMenu } from "react-icons/rx";
 import { AiOutlineClose } from "react-icons/ai";
+import AboutMenu, { ABOUT_CHILDREN } from "./nav/AboutMenu";
 import ProductMegaMenu from "./nav/ProductMegaMenu";
 import SectionLinks from "./nav/SectionLinks";
 import SolutionsMegaMenu from "./nav/SolutionsMegaMenu";
@@ -31,9 +32,7 @@ const Header = () => {
             aria-label="Main navigation"
             className="hidden items-center whitespace-nowrap text-sm font-medium lg:ml-auto lg:flex xl:text-base"
           >
-            <Link href="/about-us" className="mr-5 hover:text-secondary">
-              ABOUT US
-            </Link>
+            <AboutMenu />
             {/* <Link href="/products" className="mr-5 hover:text-secondary">
               PRODUCTS
             </Link> */}
@@ -84,6 +83,16 @@ const Header = () => {
               <Link href="/about-us" onClick={closeMenu} className="text-xl font-medium text-black">
                 ABOUT US
               </Link>
+              {ABOUT_CHILDREN.map(({ label, href }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  onClick={closeMenu}
+                  className="text-base font-medium text-black/70"
+                >
+                  {label}
+                </Link>
+              ))}
               <Link href="/products" onClick={closeMenu} className="text-xl font-medium text-black">
                 PRODUCTS
               </Link>

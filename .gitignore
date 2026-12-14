@@ -38,6 +38,9 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# local pre-rewrite backups, e.g. page.tsx.bak
+*.bak
 next-env.d.ts
 
 # build output kept for debugging only; regenerate on demand with

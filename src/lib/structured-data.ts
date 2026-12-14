@@ -92,3 +92,32 @@ export function faqNode({
     })),
   };
 }
+
+/**
+ * AboutPage for a page under /about-us that describes the company itself.
+ *
+ * The name and description are read from the generated page index, so they
+ * cannot drift from the page's own <title> and meta description, and the
+ * subject is the sitewide Organization referenced by @id rather than a second
+ * copy of it. Renders nothing for a route that is not in the index.
+ *
+ * No Person: the leadership page names nobody, and generating entries from the
+ * /about-us team tiles would invent people. No LocalBusiness or Place either -
+ * the address entity belongs to /contact-us, and two pages claiming the
+ * business location splits the signal.
+ */
+export function aboutPageNode({ route }: { route: string }) {
+  const record = PAGE_INDEX[route];
+  if (!record) return null;
+
+  return {
+    "@type": "AboutPage",
+    "@id": `${absolute(route)}#about`,
+    name: record.label,
+    description: record.description,
+    url: absolute(route),
+    mainEntityOfPage: absolute(route),
+    about: publisherRef,
+    publisher: publisherRef,
+  };
+}
