@@ -61,6 +61,20 @@ const NEEDLES = [
 /** "Team member " followed by a digit - a numbered stand-in for a real name. */
 const NUMBERED_PLACEHOLDER = new RegExp("Team" + " member \\d");
 
+/**
+ * A mustache template token left unreplaced, e.g. the SITE_URL token that every
+ * drafted JSON-LD block carries where the live origin belongs.
+ *
+ * The brief asked for a bare two-character check on the opening braces. That
+ * cannot be used: in TSX those two characters open an inline style object, and
+ * six product pages hold their markup inside string literals, so a bare check
+ * reports 65 matches on code that is already live and correct. The token shape
+ * is what actually distinguishes a placeholder from a style object - braces,
+ * then an upper-case identifier, then braces - and it matches nothing in the
+ * repo today. Built from fragments so this file cannot match itself.
+ */
+const TEMPLATE_TOKEN = new RegExp("\\{" + "\\{\\s*[A-Z][A-Z0-9_]*\\s*\\}" + "\\}");
+
 const posix = (abs) => path.relative(REPO, abs).split(path.sep).join("/");
 
 /** Every route the sitemap lists, read from the generated index itself. */
@@ -206,7 +220,8 @@ for (const route of sitemapRoutes()) {
         });
       }
 
-      const numbered = NUMBERED_PLACEHOLDER.exec(text);
+      for (const pattern of [NUMBERED_PLACEHOLDER, TEMPLATE_TOKEN]) {
+      const numbered = pattern.exec(text);
       if (numbered) {
         findings.push({
           file: posix(file),
@@ -216,6 +231,7 @@ for (const route of sitemapRoutes()) {
             .replace(/\s+/g, " ")
             .trim(),
         });
+      }
       }
     }
   }
