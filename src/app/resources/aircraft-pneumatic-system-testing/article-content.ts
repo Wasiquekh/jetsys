@@ -169,7 +169,7 @@ export const sections: ArticleSection[] = [
       },
       {
         kind: "paragraph",
-        text: "The class tables and limit values are the standard's own content and are not reproduced here. What a buyer needs from this page is the structure — three contaminants, three numbers, lower is stricter — and the knowledge that naming one is the difference between a requirement and a preference.",
+        text: "The class tables and limit values are the standard's own content and are not reproduced here. What a specifier needs from this page is the structure — three contaminants, three numbers, lower is stricter — and the knowledge that naming one is the difference between a requirement and a preference.",
       },
     ],
   },

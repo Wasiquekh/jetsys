@@ -156,7 +156,7 @@ export const sections: ArticleSection[] = [
       },
       {
         kind: "paragraph",
-        text: "Where a fleet spans the divide, the answer is dedicated equipment rather than a changeover procedure: one rig per fluid world, marked, and kept apart. Jetsys Defence builds its hydraulic servicing equipment as separate models per fluid family for this reason, so that the segregation sits in the hardware rather than in the paperwork. A [mobile hydraulic servicing trolley](/products/aviation-equipment/ground-supply-equipment/hydraulic-servicing-trolley/mobile-hydraulic-servicing-trolley) is specified and built to one fluid world, and the wider range of [hydraulic ground support equipment](/products/aviation-equipment/ground-supply-equipment/hydraulic-servicing-trolley/hydraulic-ground-support-equipment) follows the same division.",
+        text: "Where a fleet spans the divide, the answer is dedicated equipment rather than a changeover procedure: one rig per fluid world, marked, and kept apart. Jetsys Defence builds hydraulic servicing equipment to the fluid it is specified for, which is what puts the segregation in the hardware rather than in the paperwork. A [mobile hydraulic servicing trolley](/products/aviation-equipment/ground-supply-equipment/hydraulic-servicing-trolley/mobile-hydraulic-servicing-trolley) is specified and built to one fluid world, and the wider range of [hydraulic ground support equipment](/products/aviation-equipment/ground-supply-equipment/hydraulic-servicing-trolley/hydraulic-ground-support-equipment) follows the same division.",
       },
       {
         kind: "paragraph",

@@ -200,7 +200,7 @@ export const sections: ArticleSection[] = [
       },
       {
         kind: "paragraph",
-        text: "The relationship between the three definitions is what a buyer needs to carry into a tender. The coefficients belong to the document, and the document should be read.",
+        text: "The relationship between the three definitions is what a specifier needs to carry into a tender. The coefficients belong to the document, and the document should be read.",
       },
     ],
   },
@@ -466,7 +466,7 @@ export const sections: ArticleSection[] = [
     blocks: [
       {
         kind: "paragraph",
-        text: "Why this category is being indigenised now, and what that changes for a buyer.",
+        text: "Why this category is being indigenised now, and what that changes for a specifier.",
       },
       {
         kind: "paragraph",

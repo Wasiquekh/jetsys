@@ -55,7 +55,7 @@ const page = () => {
                     The Aviation Engine Starting Trolley is a portable and rugged aircraft ground support solution developed to provide reliable starting power during pre-flight and maintenance operations. This product is ideal for organizations searching for an aircraft engine starting trolley, aviation engine start trolley, engine starting trolley for aircraft, or aviation start trolley that performs consistently in operational environments.
                   </p>
                   <p className="text-black mt-4">
-                    Designed for aviation support teams, maintenance facilities, defence bases, and aerospace operators, this system also serves as a practical solution for buyers looking for an aircraft engine start unit, aircraft start cart, aviation ground power starting trolley, and aviation power supply trolley.
+                    Designed for aviation support teams, maintenance facilities, defence bases, and aerospace operators, this system also serves as a practical solution for specifiers looking for an aircraft engine start unit, aircraft start cart, aviation ground power starting trolley, and aviation power supply trolley.
                   </p>
                 </div>
               </section>
@@ -230,7 +230,7 @@ const page = () => {
                         </li>
                         <li>
                           <h4 className="font-bold text-[#5C5649]">Strong Long-Term Value</h4>
-                          A dependable investment for buyers comparing aviation engine starting trolley price, quality, durability, and performance.
+                          A dependable investment for specifiers comparing aviation engine starting trolley price, quality, durability, and performance.
                         </li>
                       </ul>
                     </div>
@@ -330,7 +330,7 @@ const page = () => {
                         </li>
                         <li>
                           <h4 className="font-bold text-[#5C5649]">Trusted Supplier Positioning</h4>
-                          Jetsys Defence is a dependable choice for buyers looking for an aviation engine start trolley supplier, aircraft ground power unit supplier, and aviation engine starting trolley manufacturer.
+                          Jetsys Defence is a dependable choice for specifiers looking for an aviation engine start trolley supplier, aircraft ground power unit supplier, and aviation engine starting trolley manufacturer.
                         </li>
                       </ul>
                     </div>

@@ -318,7 +318,7 @@ export const sections: ArticleSection[] = [
       },
       {
         kind: "paragraph",
-        text: "The specification line is short. Name the revision, including any change to it. A requirement saying DO-160 with no letter has left the choice to the supplier, and the supplier will choose the revision it has already tested to — which may be entirely reasonable, and is still a decision the buyer did not make.",
+        text: "The specification line is short. Name the revision, including any change to it. A requirement saying DO-160 with no letter has left the choice to the supplier, and the supplier will choose the revision it has already tested to — which may be entirely reasonable, and is still a decision the specifier did not make.",
       },
     ],
   },

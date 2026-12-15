@@ -65,7 +65,7 @@ const page = () => {
                 <div>
                   <h3 className="font-bold text-3xl text-[#5C5649] mb-5">What is Aircraft Engine Starting Trolley?</h3>
                   <p className="text-black">
-                    An Aircraft Engine Starting Trolley is a mobile ground support system used to provide the required power assistance for starting aircraft engines during ground operations. In aviation, buyers also search for this equipment under related terms such as aircraft start cart, aircraft ground power unit, ground power unit for aircraft, aircraft engine start unit, and aviation GSE engine starting system. Live product listings also show that buyers frequently use overlapping terms like portable engine starting trolley, GPU, and start cart when searching for aircraft starting support equipment.
+                    An Aircraft Engine Starting Trolley is a mobile ground support system used to provide the required power assistance for starting aircraft engines during ground operations. In aviation, specifiers also search for this equipment under related terms such as aircraft start cart, aircraft ground power unit, ground power unit for aircraft, aircraft engine start unit, and aviation GSE engine starting system. Live product listings also show that specifiers frequently use overlapping terms like portable engine starting trolley, GPU, and start cart when searching for aircraft starting support equipment.
                   </p>
                   <p className="text-black mt-4">
                     At Jetsys Defence, this product is developed to support efficient aircraft ground operations, improve readiness, and reduce downtime during start-up procedures.
@@ -244,7 +244,7 @@ const page = () => {
                         </li>
                         <li>
                           <h4 className="font-bold text-[#5C5649]">Strong Long-Term Value</h4>
-                          An ideal solution for buyers evaluating aircraft starting trolley price against durability, service life, and operational output.
+                          An ideal solution for specifiers evaluating aircraft starting trolley price against durability, service life, and operational output.
                         </li>
                       </ul>
                     </div>
